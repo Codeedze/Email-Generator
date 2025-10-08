@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Email Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="email-container">
+    <h1 class="email-title">Email Generator</h1>
+    <div class="email-box">
+        <button class="btn-icon generate-btn" onclick="createEmail()">
+            <ion-icon name="mail-outline"></ion-icon>
+        </button>
+        <input class="email-input" type="text" placeholder="Your email" id="mail">
+        <button class="btn-icon copy-btn" onclick="copyEmail()">
+            <ion-icon name="copy-outline"></ion-icon>
+        </button>
+        <button class="btn-icon delete-btn" onclick="deleteEmail()">
+            <ion-icon name="trash-outline"></ion-icon>
+        </button>
+    </div>
+</div>
+
+<script src="email.js"></script>
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>

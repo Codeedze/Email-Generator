@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: url("emailbg.jpg") no-repeat center center fixed;
+    background-size: cover;
+    font-family: Arial, sans-serif;
+}
+
+/* Container */
+.email-container {
+    width: 480px;
+    height: 450px;
+    border: 2px solid rgb(213, 205, 205);
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(12px);
+    background: rgba(0, 0, 0, 0.4); /* optional translucent overlay */
+    padding: 20px;
+}
+
+/* Title */
+.email-title {
+    font-size: 2rem;
+    font-weight: 500;
+    text-decoration: underline;
+    color: white;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Flex box for input + icons */
+.email-box {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 12px; /* space between input and icons */
+    color: white;
+}
+
+/* Input field */
+.email-input {
+    height: 50px;
+    flex: 1; /* makes input stretch to available width */
+    padding-left: 10px;
+    font-size: 1.3em;
+    border: none;
+    border-radius: 13px;
+}
+
+/* Buttons / icons */
+.btn-icon {
+    font-size: 2rem;
+    padding: 8px 6px;
+    color: white;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.btn-icon:hover {
+    color: #00ffff;
+}
+
